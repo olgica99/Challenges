@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background-color: #638caa;
+}
+h1,
+h2,
+p,
+ul {
+  margin-top: 0;
+}
+img {
+  max-width: 100%;
+}
+
+h2 {
+  text-align: center;
+  padding: 10px;
+}
+p {
+  padding: 10px 20px;
+  font-size: 20px;
+  text-align: justify;
+}
+.text {
+  color: white;
+  font-size: 20px;
+}
+
+.logo {
+  width: 30px;
+  float: left;
+  margin-left: 100px;
+}
+.logo::after {
+  content: "";
+  clear: both;
+  width: 100%;
+  display: block;
+}
+.navigation-bar ul {
+  padding: 10px;
+  text-align: right;
+  margin-right: 100px;
+}
+ul li {
+  list-style: none;
+  display: inline-block;
+  padding: 5px;
+}
+ul li a {
+  text-decoration: none;
+  color: white;
+}
+ul li a:hover {
+  color: #9aa7b8;
+}
+.title-image {
+  width: 450px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  padding-bottom: 10px;
+}
+
+.item {
+  float: left;
+  width: 25%;
+  padding: 10px;
+  text-align: center;
+  font-size: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+i {
+  padding-bottom: 10px;
+}
+.first-element::after {
+  content: "";
+  clear: both;
+  width: 100%;
+  display: block;
+}
+
+.item-two {
+  float: left;
+  width: 50%;
+}
+.images {
+  width: 230px;
+  padding: 10px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.sec-element::after {
+  content: "";
+  clear: both;
+  width: 100%;
+  display: block;
+}
+
+.third-item {
+  float: left;
+  width: 33.333%;
+  padding: 10px;
+}
+.third-item h2 {
+  font-size: 30px;
+}
+.text-bottom {
+  font-size: 18px;
+  text-align: center;
+  color: white;
+}
+.third-element::after {
+  content: "";
+  clear: both;
+  width: 100%;
+  display: block;
+}
+.bottom-icons {
+  margin-left: 50px;
+  margin-right: auto;
+}
+.bottom-icons a {
+  color: white;
+  display: inline-block;
+  text-decoration: none;
+  padding: 50px;
+}
+.icons {
+    display: inline;
+    margin-left: 100px;
+}
+.footer p {
+  text-align: center;
+  color: white;
+  padding: 20px;
+  margin-bottom: 0;
+}
+
+/* colors */
+.bg-blue {
+  background-color: #638caa;
+}
+.bg-white {
+  background-color: #dbdbdb;
+}
+.bg-orange {
+  background-color: #f09e84;
+}
+.bg-gray {
+  background-color: #9aa7b8;
+}
+.bg-brown {
+  background-color: #bcb9aa;
+}
+.bg-lightblue {
+  background-color: #b7ced6;
+}
+.bg-green {
+  background-color: #9ce0d1;
+}
+.bg-purple {
+  background-color: #514354;
+}

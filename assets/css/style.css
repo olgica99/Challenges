@@ -1,0 +1,28 @@
+body {
+    padding-top: 56px;
+}
+
+.background-image {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../images/home.jpg');
+    height: 80vh;
+    background-size: cover;
+    position: relative;
+    background-repeat: no-repeat;
+    max-width: 100%;
+    background-position: center;
+} 
+.background-image-container {
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.bg-p {
+   background-color: #4900D5;
+}
+@media screen and (max-width: 992px) {
+    .background-image-container {
+        width: 90%;
+    }
+}

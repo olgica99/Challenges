@@ -1,0 +1,27 @@
+@use 'sass:math';
+
+@function rem-calc($size) {
+  @return (math.div($size, 16)) * 1rem;
+}
+
+// Font settings
+$font-family-base:           'Open Sans', sans-serif;
+
+$line-height-base:           1.5;
+
+$font-weight-normal:         400;
+$font-weight-bold:           700;
+
+// Size settings
+$gutter-base:                rem-calc(30);     
+$bar-base:                   rem-calc(100);
+// Color settings
+$text-color-base:            #848484;
+$text-color-primary:         #505050;
+
+$background-color-base:      #FFF;
+
+
+
+// flex settings
+$flex-basis-third: 33.3333%;

@@ -1,0 +1,51 @@
+@use "../abstracts/variables" as var;
+@use "../abstracts/mixins" as mix;
+@use "sass:math";
+
+.first-part {
+   @extend %d-flex;
+
+   flex-basis: var.$flex-basis-third;
+   overflow: hidden;
+        @include mix.hover-efect;
+    
+  
+        @include mix.tablet-styles {
+         flex-basis: 50%;
+          }
+   
+         @include mix.mobile-l-styles {
+          flex-direction: column;
+         }
+}
+.second-part {
+    @extend %d-flex;
+ 
+    flex-basis: var.$flex-basis-third;
+    overflow: hidden;
+    @include mix.hover-efect;
+
+    @include mix.tablet-styles {
+       
+        flex-basis: 50%; 
+    }
+
+    @include mix.mobile-l-styles {
+        flex-direction: column;
+    }
+ }
+ .third-part {
+    @extend %d-flex;
+ 
+    flex-basis: var.$flex-basis-third;
+    overflow: hidden;
+    @include mix.hover-efect;
+
+    @include mix.tablet-styles {
+        flex: 50%;
+    }
+
+    @include mix.mobile-l-styles {
+        flex-direction: column;
+    }
+}

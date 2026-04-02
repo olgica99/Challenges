@@ -1,0 +1,105 @@
+@use "../abstracts/variables" as var;
+@use "../abstracts/mixins" as mix;
+@use "sass:math";
+
+.fixed-left-bar {
+    @extend %section,
+    %wrap;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+
+    @include mix.tablet-styles {
+        position: sticky;
+        background-color: var.$background-color-base;
+    }
+    @include mix.mobile-l-styles {
+        position: sticky;
+        background-color: var.$background-color-base;
+       }
+
+    .logo {
+
+        padding-bottom: (var.$gutter-base * 2);
+        display: inline-block;
+
+        @include mix.tablet-styles {
+            padding-bottom: 0;   
+            display: block;
+            width: 20%;
+           }
+        @include mix.mobile-l-styles {
+         padding-bottom: 0;   
+         display: block;
+         width: 30%;
+        }
+
+    }
+    .menu-list-content {
+       padding-left: 0;
+       list-style-type: none;
+
+       @include mix.tablet-styles {
+        display: none;
+       
+
+       }
+       @include mix.mobile-l-styles {
+           display: none;
+       }
+       
+      }
+      ul li {
+        margin-bottom: var.$gutter-base;
+      }
+      ul li a {
+        
+        text-decoration: none;
+        color: var.$text-color-base;
+
+        @include mix.tablet-styles {
+            display: none;
+           }
+
+        @include mix.mobile-l-styles {
+            display: none;
+          }
+
+        &:hover {
+            text-decoration: underline;
+        }  
+    }
+    
+    .bottom-text {
+        margin-top: (var.$gutter-base * 4);
+           a {
+             text-decoration: none;
+             color: var.$text-color-primary;
+             font-weight: bold;
+
+
+             &:hover {
+              text-decoration: underline;
+             }
+            }
+         
+        @include mix.tablet-styles {
+            display: none;
+           }
+        @include mix.mobile-l-styles {   
+            display: none;
+           }
+    }  
+     
+}  
+@include mix.tablet-styles {
+    body {
+        padding-left: 0;
+    }
+}
+@include mix.mobile-l-styles {
+    body {
+        padding-left: 0;
+    }
+}

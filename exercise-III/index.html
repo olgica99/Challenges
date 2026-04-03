@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- 3. From the given 3 numbers , find the smallest and largest, and checkare they prime.
+            Example:
+            Number = 13;
+            Number2 = 15;
+            Number3 = 20;
+            Smallest - 13 , Largest-20
+            The smallest number 13 is prime , The largest number 20 is not prime -->
+
+    <script>
+        let number1 = +prompt("Enter a number1");
+        let number2 = +prompt("Enter a number2");
+        let number3 = +prompt("Enter a number3");
+        let niza1 = [number1, number2, number3];
+
+        let max = 0;
+        let min = niza1[0];
+
+        for (let i = 0; i < niza1.length; i++) {
+            if (niza1[i] > max) {
+                max = niza1[i];
+            }
+        }
+        for (let i = 0; i < niza1.length; i++) {
+            if (niza1[i] < min) {
+                min = niza1[i];
+            }
+        }
+        function isPrime(n) {
+            if (n < 2) {
+                return `${n} is neither a prime number nor a composite number`;
+            }
+
+            for (let i = 2; i < n; i++) {
+                if (n % i === 0) {
+                    return `${n} is not a prime number`;
+                }
+            }
+            return `${n} is a prime number`;
+        }
+
+        console.log(`The largest number ${isPrime(max)}`);
+        console.log(`The smallest number ${isPrime(min)}`);
+    </script>
+</body>
+
+</html>
